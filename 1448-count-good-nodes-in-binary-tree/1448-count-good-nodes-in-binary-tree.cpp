@@ -14,15 +14,12 @@ public:
     int count = 0;
     void doit(TreeNode* node , int maxi){
         if(node == NULL) return;
-        if(node->val >= maxi){
-            maxi = node->val;
-            count++;
-        }
-        doit(node->left , maxi);
-        doit(node->right , maxi);
+        if(node->val >= maxi) count++;
+        doit(node->left , max(maxi , node->val));
+        doit(node->right , max(maxi , node->val));
     }
     int goodNodes(TreeNode* root) {
-        doit(root , INT_MIN);
+        doit(root , -1e5);
         return count;
     }
 };
