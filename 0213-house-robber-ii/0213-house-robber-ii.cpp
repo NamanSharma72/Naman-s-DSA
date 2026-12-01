@@ -1,23 +1,20 @@
 class Solution {
 public:
     int dp[100][2];
-    int doit(int idx , vector<int>& nums , int canRob){
+    int doit(int idx , vector<int>& nums , int hasSelectedFirst){
         if(idx >= nums.size()) return 0;
-        if(dp[idx][canRob] != -1) return dp[idx][canRob];
+        if(dp[idx][hasSelectedFirst] != -1) return dp[idx][hasSelectedFirst];
+        int skip = doit(idx+1 , nums , hasSelectedFirst);
         int take = 0;
-        if(idx == 0){
-            take = nums[idx] + doit(idx+2 , nums , 0);
+        if(idx == 0) take = nums[idx] + doit(idx+2 , nums , 1);
+        else if(idx == nums.size()-1){
+            if(hasSelectedFirst == 0) take = nums[idx] + doit(idx+2 , nums , hasSelectedFirst);
         }
-        else if(idx ==  nums.size()-1){
-            if(canRob == 1) take = nums[idx] + doit(idx+2 , nums , 1);
-        }
-        else take = nums[idx] + doit(idx+2 , nums , canRob);
-        int skip = doit(idx+1 , nums , canRob);
-        return dp[idx][canRob] = max(take , skip);
+        else take = nums[idx] + doit(idx+2 , nums , hasSelectedFirst);
+        return dp[idx][hasSelectedFirst] = max(take , skip);
     }
     int rob(vector<int>& nums) {
-        // 1 means can rob last house and 0 means cannot rob last house
         memset(dp , -1 , sizeof(dp));
-        return doit(0 , nums , 1);
+        return doit(0 , nums , 0);
     }
 };
