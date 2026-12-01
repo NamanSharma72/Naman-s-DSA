@@ -1,17 +1,17 @@
 class Solution {
 public:
-    int dp[100][100];
-    int doit(int currx , int curry , int m , int n){
-        if(currx == m-1 && curry == n-1) return 1;
-        if(currx >= m || curry >= n) return 0;
-        if(dp[currx][curry] != -1) return dp[currx][curry];
-        int right = 0 , down = 0;
-        if(currx+1 < m) down = doit(currx+1 , curry , m , n);
-        if(curry+1 < n) right = doit(currx , curry+1 , m , n);
-        return dp[currx][curry] = down+right;
-    }
     int uniquePaths(int m, int n) {
-        memset(dp , -1 , sizeof(dp));
-        return doit(0 , 0 , m , n);
+        vector<vector<int>> dp(m , vector<int>(n , 0));
+        dp[m-1][n-1] = 1;
+        for(int i = m-1 ; i>=0 ; i--){
+            for(int j = n-1 ; j>=0 ; j--){
+                if(i == m-1 && j == n-1) continue;
+                int right = 0 , down = 0;
+                if(i+1 < m) down = dp[i+1][j];
+                if(j+1 < n) right = dp[i][j+1];
+                dp[i][j] = right+down;
+            }
+        }
+        return dp[0][0];
     }
 };
