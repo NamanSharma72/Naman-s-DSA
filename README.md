@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0047-permutations-ii](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0047-permutations-ii) |
 | [0053-maximum-subarray](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0055-jump-game) |
+| [0063-unique-paths-ii](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0064-minimum-path-sum) |
 | [0075-sort-colors](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0078-subsets) |
@@ -498,6 +499,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0063-unique-paths-ii](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0064-minimum-path-sum) |
 | [0130-surrounded-regions](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0130-surrounded-regions) |
 | [0304-range-sum-query-2d-immutable](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0304-range-sum-query-2d-immutable) |
@@ -549,6 +551,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0062-unique-paths) |
+| [0063-unique-paths-ii](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0064-minimum-path-sum) |
 | [0072-edit-distance](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0072-edit-distance) |
 | [0091-decode-ways](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0091-decode-ways) |
