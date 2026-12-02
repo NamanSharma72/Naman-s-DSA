@@ -1,29 +1,33 @@
 class Solution {
 public:
     int dir[3] = {-1 , 0 , 1};
-    int dp[70][70][70];
-    int doit(int currx , int curry1 , int curry2 , vector<vector<int>>& grid){
-        if(currx == grid.size()-1){
-            if(curry1 == curry2) return grid[currx][curry1];
-            return grid[currx][curry1] + grid[currx][curry2];
-        }
-        if(dp[currx][curry1][curry2] != -1) return dp[currx][curry1][curry2];
-        int maxi = 0;
-        for(int i = 0; i<=2 ; i++){
-            for(int j = 0 ; j<=2 ; j++){
-                int ans = 0;
-                int newy1 = curry1 + dir[i] , newy2 = curry2 + dir[j];
-                if(newy1 < 0 || newy1 >= grid[0].size() || newy2 < 0 || newy2 >= grid[0].size()) continue;
-                if(curry1 == curry2) ans =  grid[currx][curry1] + doit(currx+1 , newy1 , newy2 , grid);
-                else ans =  grid[currx][curry1] + grid[currx][curry2]+ doit(currx+1 , newy1 , newy2 , grid);
-                maxi = max(maxi , ans);
-            }
-        }
-        return dp[currx][curry1][curry2] = maxi;
-    }
     int cherryPickup(vector<vector<int>>& grid) {
         int m = grid.size() , n = grid[0].size();
-        memset(dp , -1 , sizeof(dp));
-        return doit(0 , 0 , n-1 , grid);
+        vector<vector<vector<int>>> dp(m , vector<vector<int>>(n , vector<int>(n , 0)));
+        for(int j1 = 0 ; j1<n ; j1++){
+            for(int j2 = 0 ; j2<n ; j2++){
+                if(j1 == j2) dp[m-1][j1][j2] = grid[m-1][j1];
+                else dp[m-1][j1][j2] = grid[m-1][j1] + grid[m-1][j2];
+            }
+        }
+        for(int i = m-2 ; i>=0 ; i--){
+            for(int j1 = 0 ; j1<n ; j1++){
+                for(int j2 = 0 ; j2<n ; j2++){
+                    int maxi = 0;
+                    for(int dir1 = 0 ; dir1 <=2 ; dir1++){
+                        for(int dir2 = 0 ; dir2 <=2 ; dir2++){
+                            int newj1 = j1 + dir[dir1] , newj2 = j2 + dir[dir2];
+                            if(newj1<0 || newj2<0 || newj1>=n || newj2>=n) continue;
+                            int ans = 0;
+                            if(j1 == j2) ans = grid[i][j1] + dp[i+1][newj1][newj2];
+                            else ans = grid[i][j1] + grid[i][j2]+dp[i+1][newj1][newj2];
+                            maxi = max(maxi , ans);
+                        }
+                    }
+                    dp[i][j1][j2] = maxi;
+                }
+            }
+        }
+        return dp[0][0][n-1];
     }
 };
