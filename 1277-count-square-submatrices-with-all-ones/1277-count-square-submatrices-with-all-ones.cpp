@@ -1,27 +1,21 @@
 class Solution {
 public:
-    int dp[300][300];
-    int doit(int currx , int curry , vector<vector<int>>& matrix){
-        int down = 0 , right = 0 ,downRight = 0;
-        if(dp[currx][curry] != -1) return dp[currx][curry];
-        if(currx+1 < matrix.size() && matrix[currx+1][curry] == 1) {
-            down = doit(currx+1 , curry , matrix);
-            if(curry+1 < matrix[0].size() && matrix[currx+1][curry+1] == 1) downRight = doit(currx+1 , curry+1 , matrix);
-        }
-        if(curry+1 < matrix[0].size() && matrix[currx][curry+1] == 1) right = doit(currx , curry+1 , matrix);
-        int use = 1 + min(down , min(right , downRight));
-        return dp[currx][curry] = use;
-    }
     int countSquares(vector<vector<int>>& matrix) {
         int m = matrix.size() , n = matrix[0].size();
-        memset(dp , -1 , sizeof(dp));
-        int count = 0;
-        for(int i = 0 ; i<m ; i++){
-            for(int j = 0 ; j<n ; j++){
-                if(matrix[i][j] == 1){
-                    int ans = doit(i , j , matrix);
-                    count+=ans;
-                }
+        vector<vector<int>> dp(m , vector<int>(n , 0));
+         int count = 0;
+        if(matrix[m-1][n-1] == 1) {
+            dp[m-1][n-1] = 1;
+            count++;
+        }
+        for(int i = m-1 ; i>=0 ; i--){
+            for(int j = n-1 ; j>=0 ; j--){
+                if(i == m-1 && j == n-1 || matrix[i][j] == 0) continue;
+                int right = j+1<n && matrix[i][j+1]==1 ? dp[i][j+1] : 0;
+                int down = i+1<m && matrix[i+1][j]==1 ? dp[i+1][j] : 0;
+                int downRight = i+1<m && j+1<n && matrix[i+1][j+1]==1 ? dp[i+1][j+1]:0;
+                dp[i][j] = 1 + min(right , min(down , downRight));
+                count+=dp[i][j];
             }
         }
         return count;
