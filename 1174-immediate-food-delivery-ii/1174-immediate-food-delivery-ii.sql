@@ -1,2 +1,5 @@
 # Write your MySQL query statement below
-select round((count(case when  order_date = (select min(order_date) from delivery where customer_id = d.customer_id) and  customer_pref_delivery_date = order_date then 1 end)/count(distinct customer_id))*100 , 2) as immediate_percentage from delivery d
+with firstTable as (
+    select customer_id , order_date , customer_pref_delivery_date , row_number() over(partition by customer_id order by order_date asc ) as rnk from delivery
+)
+select round((count(case when order_date = customer_pref_delivery_date and rnk = 1 then 1 end)/count(case when rnk = 1 then 1 end))*100,2) as immediate_percentage from firstTable
