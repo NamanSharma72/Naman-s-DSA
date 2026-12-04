@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0494-target-sum](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0503-next-greater-element-ii) |
+| [0518-coin-change-ii](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0518-coin-change-ii) |
 | [0542-01-matrix](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0542-01-matrix) |
 | [0621-task-scheduler](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0621-task-scheduler) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0628-maximum-product-of-three-numbers) |
@@ -587,6 +588,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0416-partition-equal-subset-sum](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0486-predict-the-winner](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0486-predict-the-winner) |
 | [0494-target-sum](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0494-target-sum) |
+| [0518-coin-change-ii](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0518-coin-change-ii) |
 | [0542-01-matrix](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0542-01-matrix) |
 | [0678-valid-parenthesis-string](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0678-valid-parenthesis-string) |
 | [0689-maximum-sum-of-3-non-overlapping-subarrays](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0689-maximum-sum-of-3-non-overlapping-subarrays) |
@@ -1708,12 +1710,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0494-target-sum) |
+| [0518-coin-change-ii](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0518-coin-change-ii) |
 | [1049-last-stone-weight-ii](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/1049-last-stone-weight-ii) |
 ## Complete Knapsack
 |  |
 | ------- |
 | [0279-perfect-squares](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0322-coin-change) |
+| [0518-coin-change-ii](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0518-coin-change-ii) |
 ## Geometry
 |  |
 | ------- |
