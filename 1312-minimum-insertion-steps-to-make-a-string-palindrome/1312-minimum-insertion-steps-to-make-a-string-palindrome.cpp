@@ -1,17 +1,19 @@
 class Solution {
 public:
-    int dp[500][500];
-    int doit(int left , int right , string &s){
-        if(left > right) return 0;
-        if(dp[left][right] != -1) return dp[left][right];
-        int ans = 0;
-        if(s[left] == s[right]) ans = doit(left+1 , right-1 , s);
-        else ans = 1 + min(doit(left+1 , right , s) , doit(left , right-1 , s));
-        return dp[left][right] = ans;
-    }
     int minInsertions(string s) {
         int n = s.size();
-        memset(dp , -1 , sizeof(dp));
-        return doit(0 , n-1 , s);
+        vector<vector<int>> dp(n , vector<int>(n , 0));
+        for(int i = n-1 ; i>=0 ; i--){
+            for(int j  = i+1 ; j<n ; j++){
+                int ans = 0;
+                if(s[i] == s[j] && i+1 < n && j-1 >= 0) ans+=dp[i+1][j-1];
+                else{
+                    int choice1=i+1<n?dp[i+1][j]:0,choice2=j-1>=0?dp[i][j-1]:0;
+                    ans = 1 + min(choice1 , choice2);
+                }
+                dp[i][j] = ans;
+            }
+        }
+        return dp[0][n-1];
     }
 };
