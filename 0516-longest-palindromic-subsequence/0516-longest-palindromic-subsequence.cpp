@@ -4,8 +4,7 @@ public:
         int n = s.size();
         vector<vector<int>> dp(n , vector<int>(n , 0));
         for(int i = n-1 ; i>=0 ; i--){
-            for(int j = 0 ; j<n ; j++){
-                if(i > j) continue;
+            for(int j = i ; j<n ; j++){
                 int ans = 0;
                 if(s[i] == s[j]){
                     if(i == j) ans = 1;
