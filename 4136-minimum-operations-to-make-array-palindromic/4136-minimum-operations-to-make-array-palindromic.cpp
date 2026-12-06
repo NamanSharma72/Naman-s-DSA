@@ -1,54 +1,34 @@
 class Solution {
 public:
-    int find(int node, unordered_map<int,int>& parent) {
+    int find(int node , unordered_map<int,int> &parent){
         if(parent[node] == node) return node;
-
-        return parent[node] = find(parent[node], parent);
+        return parent[node] = find(parent[node] , parent);
     }
-
-    bool doUnion(int u, int v,
-                 unordered_map<int,int>& parent,
-                 unordered_map<int,int>& size) {
-
-        int parentu = find(u, parent);
-        int parentv = find(v, parent);
-
-        if(parentu == parentv) return false;
-
-        if(size[parentu] > size[parentv]) {
-            parent[parentv] = parentu;
-            size[parentu] += size[parentv];
+    bool unionKaro(int nodeU , int nodeV , unordered_map<int , int> &siz , unordered_map<int , int> &parent){
+        int parentU = find(nodeU , parent) , parentV = find(nodeV , parent);
+        if(parentU == parentV) return false;
+        if(siz[parentU] >= siz[parentV]){
+            parent[parentV] = parentU;
+            siz[parentU]+=siz[parentV];
         }
-        else {
-            parent[parentu] = parentv;
-            size[parentv] += size[parentu];
+        else{
+            parent[parentU] = parentV;
+            siz[parentV]+=siz[parentU];
         }
-
         return true;
     }
-
     int minOperations(vector<int>& nums) {
-
-        unordered_map<int,int> parent, size;
-
-        for(auto x : nums) {
-            parent[x] = x;
-            size[x] = 1;
+        int l = 0 , r = nums.size()-1 , ans = 0;
+        unordered_map<int , int> parent , siz;
+        for(int i = 0 ; i<nums.size() ; i++){
+            parent[nums[i]] = nums[i];
+            siz[nums[i]] = 1;
         }
-
-        int ans = 0;
-        int n = nums.size();
-
-        for(int i = 0; i < n/2; i++) {
-
-            int u = nums[i];
-            int v = nums[n-1-i];
-
-            if(doUnion(u, v, parent, size)) {
-                ans++;
-            }
+        while(l < r){
+            if(unionKaro(nums[l] , nums[r] , siz , parent)) ans++;
+            l++;
+            r--;
         }
-
         return ans;
     }
 };
