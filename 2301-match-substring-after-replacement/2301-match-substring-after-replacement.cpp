@@ -1,7 +1,7 @@
 class Solution {
 public:
     bool matchReplacement(string s, string sub, vector<vector<char>>& mappings) {
-       vector<vector<bool>> matrix(257 , vector<bool>(257 , false));
+       vector<vector<bool>> matrix(128 , vector<bool>(128 , false));
        for(int i = 0 ; i<mappings.size() ; i++){
             matrix[mappings[i][0]][mappings[i][1]] = true;
        }
