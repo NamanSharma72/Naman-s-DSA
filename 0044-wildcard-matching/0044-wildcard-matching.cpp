@@ -5,7 +5,7 @@ public:
         if(pIdx == p.size()) return sIdx == s.size();
         if(dp[sIdx][pIdx] != -1) return dp[sIdx][pIdx];
         bool ans = false;
-        if(s[sIdx] == p[pIdx] || (p[pIdx] == '?')) ans = doit(sIdx+1 , pIdx+1 , s , p);
+        if(sIdx < s.size() && s[sIdx] == p[pIdx] || (p[pIdx] == '?')) ans = doit(sIdx+1 , pIdx+1 , s , p);
         else if(p[pIdx] == '*') ans = doit(sIdx,pIdx+1,s,p) || (sIdx < s.size() && doit(sIdx+1,pIdx,s,p));
         return dp[sIdx][pIdx] = ans;
     }
