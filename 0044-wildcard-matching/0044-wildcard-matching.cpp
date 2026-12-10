@@ -1,16 +1,18 @@
 class Solution {
 public:
-    int dp[2001][2001];
-    int doit(int sIdx , int pIdx , string &s , string &p){
-        if(pIdx == p.size()) return sIdx == s.size();
-        if(dp[sIdx][pIdx] != -1) return dp[sIdx][pIdx];
-        bool ans = false;
-        if(sIdx < s.size() && s[sIdx] == p[pIdx] || (p[pIdx] == '?')) ans = doit(sIdx+1 , pIdx+1 , s , p);
-        else if(p[pIdx] == '*') ans = doit(sIdx,pIdx+1,s,p) || (sIdx < s.size() && doit(sIdx+1,pIdx,s,p));
-        return dp[sIdx][pIdx] = ans;
-    }
     bool isMatch(string s, string p) {
-        memset(dp , -1 , sizeof(dp));
-        return doit(0 , 0 , s , p);
+        int m = s.size() , n = p.size();
+        vector<vector<int>> dp(m+1 , vector<int>(n+1 , 0));
+        dp[m][n] = 1;
+        for(int i = m; i>=0 ; i--){
+            for(int j = n-1 ; j>=0 ; j--){
+
+                bool ans = false;
+                if((i<m) && ((s[i] == p[j]) || (p[j] == '?'))) ans = dp[i+1][j+1];
+                else if(p[j] == '*') ans = dp[i][j+1] || (i<m && dp[i+1][j]);
+                dp[i][j] = ans;
+            }
+        }
+        return dp[0][0];
     }
 };
