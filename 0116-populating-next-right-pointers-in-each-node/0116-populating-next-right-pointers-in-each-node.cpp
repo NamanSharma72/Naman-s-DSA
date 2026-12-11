@@ -18,22 +18,16 @@ public:
 
 class Solution {
 public:
+    void doit(Node* node){
+        if(node == NULL) return;
+        if(node->left != NULL) node->left->next = node->right;
+        if(node->next != NULL && node->right != NULL) node->right->next = node->next->left;
+        doit(node->left);
+        doit(node->right);
+    }
     Node* connect(Node* root) {
         if(root == NULL) return root;
-        queue<Node*> qt;
-        qt.push(root);
-        while(!qt.empty()){
-            int n = qt.size();
-            Node* prev = NULL;
-            for(int i = 0 ; i<n ; i++){
-                Node* curr = qt.front();
-                qt.pop();
-                if(prev != NULL) prev->next = curr;
-                prev = curr;
-                if(curr->left != NULL) qt.push(curr->left);
-                if(curr->right != NULL) qt.push(curr->right);
-            }
-        }
+        doit(root);
         return root;
     }
 };
