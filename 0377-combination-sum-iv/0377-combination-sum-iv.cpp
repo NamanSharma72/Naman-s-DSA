@@ -8,9 +8,9 @@ public:
         int collect = 0;
         for(int i = 0 ; i<nums.size() ; i++){
             if(sum+nums[i] <= target){
-                sum+=nums[i];
-                collect+=doit(sum ,target , nums);
-                sum-=nums[i];
+                // sum+=nums[i];
+                collect+=doit(sum+nums[i] ,target , nums);
+                // sum-=nums[i];
             }
         }
         return dp[sum] = collect;
