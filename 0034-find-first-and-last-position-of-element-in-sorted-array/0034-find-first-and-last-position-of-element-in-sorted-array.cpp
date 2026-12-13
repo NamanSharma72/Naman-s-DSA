@@ -1,7 +1,7 @@
 class Solution {
 public:
     vector<int> searchRange(vector<int>& nums, int target) {
-        if(nums.size() == 0) return {-1,-1};
+        // if(nums.size() == 0) return {-1,-1};
         int first = -1 , last = nums.size();
         int low = 0 , high = nums.size()-1;
         while(low <= high){
