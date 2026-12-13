@@ -18,28 +18,27 @@ public:
 
 class Solution {
 public:
-    void doit(Node* node){
-        if(node == NULL) return;
-        Node* leftmost = NULL;
-        Node* prev = NULL;
-        while(node != NULL){
-            if(node->left != NULL){
-                if(leftmost == NULL) leftmost = node->left;
-                if(prev != NULL) prev->next = node->left;
-                prev = node->left;
-            }
-            if(node->right != NULL){
-                if(leftmost == NULL) leftmost = node->right;
-                if(prev != NULL) prev->next = node->right;
-                prev = node->right;
-            }
-            
-            node = node->next;
-        }
-        doit(leftmost);
-    }
     Node* connect(Node* root) {
-        doit(root);
+        Node* leftMost = root;
+        while(leftMost != NULL){
+            Node* prev = NULL;
+            Node* node = leftMost;
+            Node* nextleftMost = NULL;
+            while(node != NULL){
+                if(node->left != NULL){
+                    if(nextleftMost == NULL) nextleftMost = node->left;
+                    if(prev != NULL) prev->next = node->left;
+                    prev = node->left;
+                }
+                if(node->right != NULL){
+                    if(nextleftMost == NULL) nextleftMost = node->right;
+                    if(prev != NULL) prev->next = node->right;
+                    prev = node->right;
+                }
+                node = node->next;
+            }
+            leftMost = nextleftMost;
+        }
         return root;
     }
 };
