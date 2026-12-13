@@ -11,17 +11,19 @@
  */
 class Solution {
 public:
-    int depthX = 0;
-    int depthY = 0;
+    int depthX = -1;
+    int depthY = -1;
     bool same = false;
     void doit(TreeNode* node , int depth , int x , int y){
         if(node == NULL) return;
+
         if(node->left != NULL && node->right != NULL){
             if((node->left->val == x && node->right->val == y) || (node->left->val == y && node->right->val == x)){
                 same = true;
                 return;
             }
         }
+        if(depthX != -1 && depthY != -1) return;
         if(node->val == x) depthX = depth;
         if(node->val == y) depthY = depth;
         doit(node->left , depth+1 , x , y);
