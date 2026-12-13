@@ -8,6 +8,6 @@ public:
             else if(mid < nums.size()-1 && nums[mid+1] >= nums[mid]) low = mid+1;
             else high = mid-1;
         }
-        return low;
+        return -1;
     }
 };
