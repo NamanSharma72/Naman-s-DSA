@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0162-find-peak-element) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0189-rotate-array](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0189-rotate-array) |
+| [0200-number-of-islands](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0204-count-primes) |
 | [0213-house-robber-ii](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0213-house-robber-ii) |
 | [0216-combination-sum-iii](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0216-combination-sum-iii) |
@@ -351,6 +352,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0210-course-schedule-ii) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
@@ -416,6 +418,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0127-word-ladder](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0127-word-ladder) |
 | [0130-surrounded-regions](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0130-surrounded-regions) |
 | [0199-binary-tree-right-side-view](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0210-course-schedule-ii) |
 | [0279-perfect-squares](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0279-perfect-squares) |
@@ -477,6 +480,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0130-surrounded-regions](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0130-surrounded-regions) |
+| [0200-number-of-islands](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0684-redundant-connection) |
 | [0778-swim-in-rising-water](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0778-swim-in-rising-water) |
@@ -541,6 +545,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0064-minimum-path-sum) |
 | [0130-surrounded-regions](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0130-surrounded-regions) |
+| [0200-number-of-islands](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0200-number-of-islands) |
 | [0304-range-sum-query-2d-immutable](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0304-range-sum-query-2d-immutable) |
 | [0417-pacific-atlantic-water-flow](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0417-pacific-atlantic-water-flow) |
 | [0542-01-matrix](https://github.com/Naman2004-cyber/Naman-s-DSA/tree/master/0542-01-matrix) |
